@@ -101,7 +101,10 @@
   "music": [
     "arts-music-000008",
     "arts-music-000006",
-    "arts-music-000007"
+    "arts-music-000007",
+    "games-anime-000020",
+    "games-anime-000027",
+    "games-anime-000009"
   ],
   "waltz": [
     "arts-music-000009"
@@ -246,7 +249,8 @@
     "arts-painting-000001"
   ],
   "perspective": [
-    "arts-painting-000002"
+    "arts-painting-000002",
+    "humanities-literature-000022"
   ],
   "composition": [
     "arts-painting-000002"
@@ -501,7 +505,8 @@
   ],
   "geometry": [
     "brain-math-puzzles-000004",
-    "brain-math-puzzles-000039"
+    "brain-math-puzzles-000039",
+    "humanities-literature-000022"
   ],
   "algebra": [
     "brain-math-puzzles-000005"
@@ -668,10 +673,349 @@
   "characteristic-polynomial": [
     "brain-math-puzzles-000044"
   ],
+  "acgn": [
+    "games-anime-000007",
+    "games-anime-000008",
+    "games-anime-000010",
+    "games-anime-000013",
+    "games-anime-000014",
+    "games-anime-000016",
+    "games-anime-000018",
+    "games-anime-000020",
+    "games-anime-000021",
+    "games-anime-000023",
+    "games-anime-000026",
+    "games-anime-000027",
+    "games-anime-000028",
+    "games-anime-000032",
+    "games-anime-000034",
+    "games-anime-000035",
+    "games-anime-000037",
+    "games-anime-000038",
+    "games-anime-000006",
+    "games-anime-000009",
+    "games-anime-000011",
+    "games-anime-000012",
+    "games-anime-000015",
+    "games-anime-000017",
+    "games-anime-000019",
+    "games-anime-000022",
+    "games-anime-000024",
+    "games-anime-000025",
+    "games-anime-000029",
+    "games-anime-000030",
+    "games-anime-000031",
+    "games-anime-000033",
+    "games-anime-000036",
+    "games-video-games-000007",
+    "games-video-games-000008",
+    "games-video-games-000001",
+    "games-video-games-000002",
+    "games-video-games-000003",
+    "games-video-games-000004",
+    "games-video-games-000005",
+    "games-video-games-000006",
+    "humanities-literature-000019",
+    "humanities-literature-000013",
+    "humanities-literature-000014",
+    "humanities-literature-000015",
+    "humanities-literature-000016",
+    "humanities-literature-000017",
+    "humanities-literature-000018",
+    "humanities-literature-000020",
+    "humanities-literature-000021",
+    "humanities-literature-000022",
+    "humanities-literature-000023"
+  ],
   "anime": [
+    "games-anime-000007",
+    "games-anime-000008",
+    "games-anime-000010",
+    "games-anime-000013",
+    "games-anime-000014",
+    "games-anime-000018",
+    "games-anime-000020",
+    "games-anime-000023",
+    "games-anime-000026",
+    "games-anime-000027",
+    "games-anime-000028",
+    "games-anime-000035",
+    "games-anime-000037",
+    "games-anime-000038",
+    "games-anime-000006",
+    "games-anime-000009",
+    "games-anime-000017",
+    "games-anime-000029",
+    "games-anime-000030",
+    "games-anime-000033",
     "games-anime-000001",
     "games-anime-000004",
     "games-anime-000005"
+  ],
+  "ghibli": [
+    "games-anime-000007",
+    "games-anime-000008"
+  ],
+  "studio-logos": [
+    "games-anime-000007"
+  ],
+  "hayao-miyazaki": [
+    "games-anime-000008"
+  ],
+  "makoto-shinkai": [
+    "games-anime-000008"
+  ],
+  "land-of-the-lustrous": [
+    "games-anime-000010"
+  ],
+  "rendering": [
+    "games-anime-000010"
+  ],
+  "cel-shading": [
+    "games-anime-000010"
+  ],
+  "clannad": [
+    "games-anime-000013"
+  ],
+  "character-design": [
+    "games-anime-000013",
+    "games-anime-000030",
+    "humanities-literature-000021"
+  ],
+  "game-adaptation": [
+    "games-anime-000013"
+  ],
+  "cel-animation": [
+    "games-anime-000014",
+    "games-anime-000002"
+  ],
+  "compositing": [
+    "games-anime-000014",
+    "games-anime-000017",
+    "games-video-games-000002"
+  ],
+  "animation": [
+    "games-anime-000016",
+    "games-anime-000021",
+    "games-anime-000032",
+    "games-anime-000034",
+    "games-anime-000002"
+  ],
+  "chinese-animation": [
+    "games-anime-000016"
+  ],
+  "shanghai-animation-film-studio": [
+    "games-anime-000016"
+  ],
+  "the-flowers-of-evil": [
+    "games-anime-000018"
+  ],
+  "animation-production": [
+    "games-anime-000018",
+    "games-anime-000023",
+    "games-anime-000026",
+    "games-anime-000028",
+    "games-anime-000035",
+    "games-anime-000037",
+    "games-anime-000038",
+    "games-anime-000005"
+  ],
+  "rotoscoping": [
+    "games-anime-000018"
+  ],
+  "k-on": [
+    "games-anime-000020"
+  ],
+  "acoustics": [
+    "games-anime-000020"
+  ],
+  "storyboarding": [
+    "games-anime-000021",
+    "humanities-literature-000014"
+  ],
+  "screen-direction": [
+    "games-anime-000021"
+  ],
+  "haikyu": [
+    "games-anime-000023"
+  ],
+  "gravity": [
+    "games-anime-000023",
+    "science-physics-000004"
+  ],
+  "shirobako": [
+    "games-anime-000026"
+  ],
+  "sound-euphonium": [
+    "games-anime-000027",
+    "games-anime-000009"
+  ],
+  "woodwinds": [
+    "games-anime-000027"
+  ],
+  "walk-cycle": [
+    "games-anime-000028"
+  ],
+  "relative-motion": [
+    "games-anime-000028"
+  ],
+  "animation-principles": [
+    "games-anime-000032"
+  ],
+  "inertia": [
+    "games-anime-000032"
+  ],
+  "tom-and-jerry": [
+    "games-anime-000034"
+  ],
+  "film-music": [
+    "games-anime-000034"
+  ],
+  "sampling": [
+    "games-anime-000035",
+    "games-video-games-000001"
+  ],
+  "optics": [
+    "games-anime-000035",
+    "games-anime-000015",
+    "humanities-literature-000023",
+    "science-physics-000016",
+    "science-physics-000009",
+    "science-physics-000011",
+    "science-physics-000040",
+    "science-physics-000041"
+  ],
+  "color-design": [
+    "games-anime-000037"
+  ],
+  "timing": [
+    "games-anime-000038"
+  ],
+  "evangelion": [
+    "games-anime-000006"
+  ],
+  "shot-duration": [
+    "games-anime-000006"
+  ],
+  "film-criticism": [
+    "games-anime-000006",
+    "games-anime-000012",
+    "games-anime-000015",
+    "games-anime-000024",
+    "games-anime-000025",
+    "games-anime-000029",
+    "games-anime-000031"
+  ],
+  "film-sound": [
+    "games-anime-000009"
+  ],
+  "literary-criticism": [
+    "games-anime-000011"
+  ],
+  "viktor-shklovsky": [
+    "games-anime-000011"
+  ],
+  "leo-tolstoy": [
+    "games-anime-000011"
+  ],
+  "sergei-eisenstein": [
+    "games-anime-000012",
+    "games-anime-000036"
+  ],
+  "montage": [
+    "games-anime-000012",
+    "games-anime-000024",
+    "pop-culture-movies-000002"
+  ],
+  "metaphor": [
+    "games-anime-000012"
+  ],
+  "vertigo": [
+    "games-anime-000015"
+  ],
+  "cinematography": [
+    "games-anime-000015",
+    "pop-culture-movies-000004"
+  ],
+  "animation-criticism": [
+    "games-anime-000017",
+    "games-anime-000036"
+  ],
+  "thomas-lamarre": [
+    "games-anime-000017"
+  ],
+  "media-studies": [
+    "games-anime-000019"
+  ],
+  "henry-jenkins": [
+    "games-anime-000019"
+  ],
+  "transmedia-storytelling": [
+    "games-anime-000019"
+  ],
+  "art-criticism": [
+    "games-anime-000022"
+  ],
+  "walter-benjamin": [
+    "games-anime-000022"
+  ],
+  "reproduction": [
+    "games-anime-000022"
+  ],
+  "aura": [
+    "games-anime-000022"
+  ],
+  "andre-bazin": [
+    "games-anime-000024"
+  ],
+  "spatial-continuity": [
+    "games-anime-000024"
+  ],
+  "gerard-genette": [
+    "games-anime-000025",
+    "humanities-literature-000019"
+  ],
+  "rashomon": [
+    "games-anime-000025"
+  ],
+  "narratology": [
+    "games-anime-000025"
+  ],
+  "masaaki-yuasa": [
+    "games-anime-000029",
+    "games-anime-000033"
+  ],
+  "auteur-theory": [
+    "games-anime-000029"
+  ],
+  "cultural-criticism": [
+    "games-anime-000030"
+  ],
+  "hiroki-azuma": [
+    "games-anime-000030"
+  ],
+  "alfred-hitchcock": [
+    "games-anime-000031"
+  ],
+  "suspense": [
+    "games-anime-000031"
+  ],
+  "editing": [
+    "games-anime-000031",
+    "pop-culture-movies-000002",
+    "pop-culture-tv-000002"
+  ],
+  "ping-pong": [
+    "games-anime-000033"
+  ],
+  "manga-adaptation": [
+    "games-anime-000033"
+  ],
+  "disney": [
+    "games-anime-000036"
+  ],
+  "transformation": [
+    "games-anime-000036"
   ],
   "op": [
     "games-anime-000001"
@@ -682,17 +1026,21 @@
   "anime-history": [
     "games-anime-000002"
   ],
-  "cel-animation": [
-    "games-anime-000002"
-  ],
-  "animation": [
-    "games-anime-000002"
-  ],
   "anime-adaptation": [
     "games-anime-000003"
   ],
   "manga": [
-    "games-anime-000003"
+    "games-anime-000003",
+    "humanities-literature-000013",
+    "humanities-literature-000014",
+    "humanities-literature-000015",
+    "humanities-literature-000016",
+    "humanities-literature-000017",
+    "humanities-literature-000018",
+    "humanities-literature-000020",
+    "humanities-literature-000021",
+    "humanities-literature-000022",
+    "humanities-literature-000023"
   ],
   "storytelling": [
     "games-anime-000003",
@@ -706,9 +1054,6 @@
     "games-anime-000004"
   ],
   "storyboard": [
-    "games-anime-000005"
-  ],
-  "animation-production": [
     "games-anime-000005"
   ],
   "go": [
@@ -737,7 +1082,8 @@
     "games-board-games-000003"
   ],
   "game-design": [
-    "games-board-games-000003"
+    "games-board-games-000003",
+    "games-video-games-000003"
   ],
   "catan": [
     "games-board-games-000004"
@@ -1059,6 +1405,65 @@
   ],
   "metroid": [
     "games-specific-titles-000040"
+  ],
+  "video-games": [
+    "games-video-games-000007",
+    "games-video-games-000008"
+  ],
+  "pixel-art": [
+    "games-video-games-000007"
+  ],
+  "integer-scaling": [
+    "games-video-games-000007"
+  ],
+  "sword-art-online": [
+    "games-video-games-000008"
+  ],
+  "virtual-reality": [
+    "games-video-games-000008"
+  ],
+  "depth-perception": [
+    "games-video-games-000008"
+  ],
+  "visual-novels": [
+    "games-video-games-000001",
+    "games-video-games-000002",
+    "games-video-games-000003",
+    "games-video-games-000004",
+    "games-video-games-000005",
+    "games-video-games-000006"
+  ],
+  "galgame": [
+    "games-video-games-000001",
+    "games-video-games-000002",
+    "games-video-games-000003",
+    "games-video-games-000004",
+    "games-video-games-000005",
+    "games-video-games-000006"
+  ],
+  "digital-audio": [
+    "games-video-games-000001"
+  ],
+  "opacity": [
+    "games-video-games-000002"
+  ],
+  "persistent-data": [
+    "games-video-games-000003"
+  ],
+  "game-production": [
+    "games-video-games-000004",
+    "games-video-games-000005",
+    "games-video-games-000006"
+  ],
+  "character-art": [
+    "games-video-games-000004"
+  ],
+  "scripting": [
+    "games-video-games-000005"
+  ],
+  "localization": [
+    "games-video-games-000006",
+    "humanities-literature-000016"
   ],
   "manhattanhenge": [
     "general-everyday-trivia-000001"
@@ -1382,6 +1787,71 @@
   ],
   "plato": [
     "humanities-classics-000001"
+  ],
+  "light-novels": [
+    "humanities-literature-000019"
+  ],
+  "publishing": [
+    "humanities-literature-000019"
+  ],
+  "paratext": [
+    "humanities-literature-000019"
+  ],
+  "comics-theory": [
+    "humanities-literature-000013",
+    "humanities-literature-000018",
+    "humanities-literature-000020"
+  ],
+  "scott-mccloud": [
+    "humanities-literature-000013",
+    "humanities-literature-000018",
+    "humanities-literature-000020"
+  ],
+  "closure": [
+    "humanities-literature-000013"
+  ],
+  "bakuman": [
+    "humanities-literature-000014"
+  ],
+  "manga-production": [
+    "humanities-literature-000014",
+    "humanities-literature-000017"
+  ],
+  "page-layout": [
+    "humanities-literature-000015"
+  ],
+  "bookbinding": [
+    "humanities-literature-000015"
+  ],
+  "mirror-image": [
+    "humanities-literature-000016"
+  ],
+  "rgb": [
+    "humanities-literature-000017"
+  ],
+  "scanning": [
+    "humanities-literature-000017"
+  ],
+  "panel-transitions": [
+    "humanities-literature-000018"
+  ],
+  "photography": [
+    "humanities-literature-000020"
+  ],
+  "osamu-tezuka": [
+    "humanities-literature-000021"
+  ],
+  "star-system": [
+    "humanities-literature-000021"
+  ],
+  "slam-dunk": [
+    "humanities-literature-000022"
+  ],
+  "printing": [
+    "humanities-literature-000023"
+  ],
+  "moire": [
+    "humanities-literature-000023"
   ],
   "chinese-classics": [
     "humanities-literature-000003",
@@ -1732,13 +2202,6 @@
     "pop-culture-movies-000002",
     "pop-culture-movies-000004"
   ],
-  "montage": [
-    "pop-culture-movies-000002"
-  ],
-  "editing": [
-    "pop-culture-movies-000002",
-    "pop-culture-tv-000002"
-  ],
   "box-office": [
     "pop-culture-movies-000003"
   ],
@@ -1746,9 +2209,6 @@
     "pop-culture-movies-000003"
   ],
   "long-take": [
-    "pop-culture-movies-000004"
-  ],
-  "cinematography": [
     "pop-culture-movies-000004"
   ],
   "post-credit-scene": [
@@ -2285,13 +2745,6 @@
   "ideal-gas": [
     "science-physics-000015"
   ],
-  "optics": [
-    "science-physics-000016",
-    "science-physics-000009",
-    "science-physics-000011",
-    "science-physics-000040",
-    "science-physics-000041"
-  ],
   "interference": [
     "science-physics-000016",
     "science-physics-000040"
@@ -2353,9 +2806,6 @@
   ],
   "constants": [
     "science-physics-000003"
-  ],
-  "gravity": [
-    "science-physics-000004"
   ],
   "free-fall": [
     "science-physics-000004"
