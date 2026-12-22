@@ -299,6 +299,138 @@
     "file": "data/questions/brain/math-puzzles/university-expansion-001.jsonl",
     "line": 34
   },
+  "games-anime-000007": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 1
+  },
+  "games-anime-000008": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 2
+  },
+  "games-anime-000010": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 3
+  },
+  "games-anime-000013": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 4
+  },
+  "games-anime-000014": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 5
+  },
+  "games-anime-000016": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 6
+  },
+  "games-anime-000018": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 7
+  },
+  "games-anime-000020": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 8
+  },
+  "games-anime-000021": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 9
+  },
+  "games-anime-000023": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 10
+  },
+  "games-anime-000026": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 11
+  },
+  "games-anime-000027": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 12
+  },
+  "games-anime-000028": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 13
+  },
+  "games-anime-000032": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 14
+  },
+  "games-anime-000034": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 15
+  },
+  "games-anime-000035": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 16
+  },
+  "games-anime-000037": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 17
+  },
+  "games-anime-000038": {
+    "file": "data/questions/games/anime/acgn-animation.jsonl",
+    "line": 18
+  },
+  "games-anime-000006": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 1
+  },
+  "games-anime-000009": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 2
+  },
+  "games-anime-000011": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 3
+  },
+  "games-anime-000012": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 4
+  },
+  "games-anime-000015": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 5
+  },
+  "games-anime-000017": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 6
+  },
+  "games-anime-000019": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 7
+  },
+  "games-anime-000022": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 8
+  },
+  "games-anime-000024": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 9
+  },
+  "games-anime-000025": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 10
+  },
+  "games-anime-000029": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 11
+  },
+  "games-anime-000030": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 12
+  },
+  "games-anime-000031": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 13
+  },
+  "games-anime-000033": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 14
+  },
+  "games-anime-000036": {
+    "file": "data/questions/games/anime/acgn-criticism.jsonl",
+    "line": 15
+  },
   "games-anime-000001": {
     "file": "data/questions/games/anime/broad-expansion-001.jsonl",
     "line": 1
@@ -539,6 +671,38 @@
     "file": "data/questions/games/specific-titles/popular-games-expansion-001.jsonl",
     "line": 40
   },
+  "games-video-games-000007": {
+    "file": "data/questions/games/video-games/acgn-games.jsonl",
+    "line": 1
+  },
+  "games-video-games-000008": {
+    "file": "data/questions/games/video-games/acgn-games.jsonl",
+    "line": 2
+  },
+  "games-video-games-000001": {
+    "file": "data/questions/games/video-games/acgn-visual-novels.jsonl",
+    "line": 1
+  },
+  "games-video-games-000002": {
+    "file": "data/questions/games/video-games/acgn-visual-novels.jsonl",
+    "line": 2
+  },
+  "games-video-games-000003": {
+    "file": "data/questions/games/video-games/acgn-visual-novels.jsonl",
+    "line": 3
+  },
+  "games-video-games-000004": {
+    "file": "data/questions/games/video-games/acgn-visual-novels.jsonl",
+    "line": 4
+  },
+  "games-video-games-000005": {
+    "file": "data/questions/games/video-games/acgn-visual-novels.jsonl",
+    "line": 5
+  },
+  "games-video-games-000006": {
+    "file": "data/questions/games/video-games/acgn-visual-novels.jsonl",
+    "line": 6
+  },
   "general-everyday-trivia-000001": {
     "file": "data/questions/general/everyday-trivia/quiz-master-ppt.jsonl",
     "line": 1
@@ -722,6 +886,50 @@
   "humanities-classics-000001": {
     "file": "data/questions/humanities/classics/humanities-expansion-001.jsonl",
     "line": 1
+  },
+  "humanities-literature-000019": {
+    "file": "data/questions/humanities/literature/acgn-light-novels.jsonl",
+    "line": 1
+  },
+  "humanities-literature-000013": {
+    "file": "data/questions/humanities/literature/acgn-manga.jsonl",
+    "line": 1
+  },
+  "humanities-literature-000014": {
+    "file": "data/questions/humanities/literature/acgn-manga.jsonl",
+    "line": 2
+  },
+  "humanities-literature-000015": {
+    "file": "data/questions/humanities/literature/acgn-manga.jsonl",
+    "line": 3
+  },
+  "humanities-literature-000016": {
+    "file": "data/questions/humanities/literature/acgn-manga.jsonl",
+    "line": 4
+  },
+  "humanities-literature-000017": {
+    "file": "data/questions/humanities/literature/acgn-manga.jsonl",
+    "line": 5
+  },
+  "humanities-literature-000018": {
+    "file": "data/questions/humanities/literature/acgn-manga.jsonl",
+    "line": 6
+  },
+  "humanities-literature-000020": {
+    "file": "data/questions/humanities/literature/acgn-manga.jsonl",
+    "line": 7
+  },
+  "humanities-literature-000021": {
+    "file": "data/questions/humanities/literature/acgn-manga.jsonl",
+    "line": 8
+  },
+  "humanities-literature-000022": {
+    "file": "data/questions/humanities/literature/acgn-manga.jsonl",
+    "line": 9
+  },
+  "humanities-literature-000023": {
+    "file": "data/questions/humanities/literature/acgn-manga.jsonl",
+    "line": 10
   },
   "humanities-literature-000003": {
     "file": "data/questions/humanities/literature/humanities-expansion-001.jsonl",

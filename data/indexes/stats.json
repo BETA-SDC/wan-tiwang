@@ -1,12 +1,13 @@
 {
-  "total": 416,
+  "total": 468,
   "with_media": 3,
   "by_status": {
     "review": 332,
-    "published": 84
+    "published": 84,
+    "draft": 52
   },
   "by_type": {
-    "single_choice": 354,
+    "single_choice": 406,
     "true_false": 18,
     "multiple_choice": 10,
     "fill_blank": 19,
@@ -14,8 +15,8 @@
     "short_answer": 2
   },
   "by_difficulty": {
-    "medium": 163,
-    "easy": 72,
+    "medium": 171,
+    "easy": 116,
     "hard": 115
   },
   "by_category": {
@@ -26,10 +27,11 @@
     "brain.lateral-thinking": 2,
     "brain.logic": 5,
     "brain.math-puzzles": 44,
-    "games.anime": 5,
+    "games.anime": 38,
     "games.board-games": 5,
     "games.esports": 10,
     "games.specific-titles": 40,
+    "games.video-games": 8,
     "general.everyday-trivia": 1,
     "general.weird-facts": 2,
     "geography.cities": 4,
@@ -41,7 +43,7 @@
     "history.modern-china": 5,
     "history.world-history": 16,
     "humanities.classics": 1,
-    "humanities.literature": 12,
+    "humanities.literature": 23,
     "humanities.mythology": 2,
     "humanities.philosophy": 1,
     "language.chinese": 11,
